@@ -10,3 +10,5 @@
 .env*
 *.pfx
 *.pem
+appsettings.Local.json
+
