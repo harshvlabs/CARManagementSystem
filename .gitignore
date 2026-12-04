@@ -1,2 +1,12 @@
-bin/
-obj/
+**/bin/
+**/obj/
+**/node_modules/
+**/.angular/
+**/dist/
+**/coverage/
+**/TestResults/
+.vs/
+*.user
+.env*
+*.pfx
+*.pem
